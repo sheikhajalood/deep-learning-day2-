@@ -1,0 +1,14 @@
+names:
+- '-'
+- POTHOLE DETECTION - v3 2024-02-20 3-40pm
+- object
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: pothole-detection-5c180
+  url: https://universe.roboflow.com/noor-mtiti/pothole-detection-5c180/dataset/1
+  version: 1
+  workspace: noor-mtiti
+test: ../test/images
+train: ../train/images
+val: ../valid/images

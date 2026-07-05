@@ -1,0 +1,14 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['cat', 'dog']
+
+roboflow:
+  workspace: s-workspace-vcmmg
+  project: cat-dog-dog-cat
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/s-workspace-vcmmg/cat-dog-dog-cat/dataset/1
+
